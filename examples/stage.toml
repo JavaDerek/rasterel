@@ -1,0 +1,10 @@
+preset = "concert1978"
+aspect = "crop"
+size = "768x576"
+sensitivity = 0.34
+halation = 0.32
+registration = 1
+aperture = 0.45
+delay = true
+codec = "h264"
+audio = "auto"

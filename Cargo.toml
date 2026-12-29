@@ -1,0 +1,8 @@
+[package]
+name = "rasterel-pal"
+edition = "2024"
+version = "0.1.0"
+license = "MIT"
+
+[dependencies]
+ntsc-rs = { git = "https://github.com/boris-timofeenko/ntsc-rs-pal.git", rev = "8ad3cb89148fbf3e1bed22125632cb3a40a163ea", features = ["rayon"] }

@@ -1,0 +1,5 @@
+include Cargo.toml Cargo.lock src/main.rs
+include CONTRIBUTING.md requirements-validation.txt
+include docs/pipeline.md docs/experimental.md docs/studio.md
+include examples/batch.json examples/stage.toml
+include tests/transfer.cpp tests/transfer.py

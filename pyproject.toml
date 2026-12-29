@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rasterel"
+version = "0.1.0"
+requires-python = ">=3.11"
+license = "MIT"
+description = "Analogue television camera and PAL simulation for Linux"
+readme = "README.md"
+license-files = ["LICENSE", "THIRD_PARTY.md", "docs/ntsc-rs-MIT.txt"]
+
+[project.optional-dependencies]
+studio = ["numpy==2.2.6"]
+
+[project.scripts]
+rasterel = "rasterel.cli:main"
+
+[tool.setuptools]
+packages = ["rasterel"]
